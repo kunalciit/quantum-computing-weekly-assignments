@@ -9,5 +9,6 @@ Each week has its own folder with a Jupyter notebook (code, outputs, visualisati
 ## Assignments
 
 | Week | Topic | Notebook | Status |
-|---|---|---|---|---|
-| 1 | Quantum computing fundamentals, Qiskit and PennyLane basics, Bell state | [Coding solutions](Week1/Week1_Coding_Solutions.ipynb) ([Open in Colab](https://colab.research.google.com/github/luvchakra/quantum-computing-weekly-assignments/blob/main/Week1/Week1_Coding_Solutions.ipynb)) | In Progress |
+|---|---|---|---|
+| 1 | Quantum computing fundamentals, Qiskit and PennyLane basics, Bell state | ([Open in Colab](https://github.com/kunalciit/quantum-computing-weekly-assignments/blob/main/Week1_Assignment.ipynb))) | In Progress |
+
